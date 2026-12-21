@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T20:35:22.133Z",
+  "generatedAt": "2026-12-21T11:45:54.019Z",
   "sites": {
     "arangia-gr": {
       "url": "https://arangia.gr/",
-      "scannedAt": "2026-12-14T20:17:11.086Z",
+      "scannedAt": "2026-12-21T11:26:10.373Z",
       "pages": [
         "https://arangia.gr/",
         "https://arangia.gr/rooms",
@@ -13,34 +13,34 @@
       ],
       "mobile": {
         "scores": {
-          "performance": 85,
+          "performance": 79,
           "accessibility": 94,
           "best-practices": 100,
           "seo": 100
         },
         "metrics": {
-          "lcp": 2830,
-          "fcp": 1077,
-          "tbt": 0,
+          "lcp": 1832,
+          "fcp": 1172,
+          "tbt": 154,
           "cls": 0.003,
-          "si": 1077
+          "si": 1740
         },
         "pagesChecked": 5,
         "perPage": [
           {
             "url": "https://arangia.gr/",
             "scores": {
-              "performance": 95,
+              "performance": 98,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 2830,
-              "fcp": 1077,
-              "tbt": 0,
+              "lcp": 1832,
+              "fcp": 1172,
+              "tbt": 154,
               "cls": 0.003,
-              "si": 1077
+              "si": 1740
             }
           },
           {
@@ -52,59 +52,59 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 2526,
-              "fcp": 1090,
+              "lcp": 2581,
+              "fcp": 1171,
               "tbt": 0,
               "cls": 0.012,
-              "si": 1285
+              "si": 1381
             }
           },
           {
             "url": "https://arangia.gr/kos",
             "scores": {
-              "performance": 85,
+              "performance": 79,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 4400,
-              "fcp": 993,
+              "lcp": 5584,
+              "fcp": 1140,
               "tbt": 0,
               "cls": 0.015,
-              "si": 1265
+              "si": 1290
             }
           },
           {
             "url": "https://arangia.gr/gallery",
             "scores": {
-              "performance": 94,
+              "performance": 89,
               "accessibility": 98,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 2986,
-              "fcp": 1070,
+              "lcp": 3840,
+              "fcp": 1044,
               "tbt": 0,
               "cls": 0.001,
-              "si": 1413
+              "si": 1771
             }
           },
           {
             "url": "https://arangia.gr/contact",
             "scores": {
-              "performance": 96,
+              "performance": 90,
               "accessibility": 94,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 2830,
-              "fcp": 1018,
+              "lcp": 3698,
+              "fcp": 1059,
               "tbt": 0,
               "cls": 0.001,
-              "si": 1130
+              "si": 1617
             }
           }
         ],
@@ -152,16 +152,13 @@
             ]
           },
           {
-            "id": "largest-contentful-paint-element",
-            "title": "Largest Contentful Paint element",
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow",
             "category": "performance",
             "score": 0,
-            "displayValue": "2,830 ms",
+            "displayValue": "",
             "pages": [
-              "https://arangia.gr/",
               "https://arangia.gr/rooms",
-              "https://arangia.gr/kos",
-              "https://arangia.gr/gallery",
               "https://arangia.gr/contact"
             ]
           },
@@ -183,6 +180,19 @@
             "category": "performance",
             "score": 0,
             "displayValue": "Est savings of 29 KiB",
+            "pages": [
+              "https://arangia.gr/rooms",
+              "https://arangia.gr/kos",
+              "https://arangia.gr/gallery",
+              "https://arangia.gr/contact"
+            ]
+          },
+          {
+            "id": "largest-contentful-paint-element",
+            "title": "Largest Contentful Paint element",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "2,580 ms",
             "pages": [
               "https://arangia.gr/rooms",
               "https://arangia.gr/kos",
@@ -234,10 +244,9 @@
             "id": "largest-contentful-paint",
             "title": "Largest Contentful Paint",
             "category": "performance",
-            "score": 39,
-            "displayValue": "4.4 s",
+            "score": 18,
+            "displayValue": "5.6 s",
             "pages": [
-              "https://arangia.gr/",
               "https://arangia.gr/rooms",
               "https://arangia.gr/kos",
               "https://arangia.gr/gallery",
@@ -296,10 +305,11 @@
             "id": "interactive",
             "title": "Time to Interactive",
             "category": "performance",
-            "score": 83,
-            "displayValue": "4.4 s",
+            "score": 69,
+            "displayValue": "5.6 s",
             "pages": [
-              "https://arangia.gr/kos"
+              "https://arangia.gr/kos",
+              "https://arangia.gr/gallery"
             ]
           }
         ],
@@ -348,34 +358,34 @@
       },
       "desktop": {
         "scores": {
-          "performance": 91,
+          "performance": 85,
           "accessibility": 94,
           "best-practices": 100,
           "seo": 100
         },
         "metrics": {
-          "lcp": 827,
-          "fcp": 381,
+          "lcp": 779,
+          "fcp": 323,
           "tbt": 0,
           "cls": 0.011,
-          "si": 651
+          "si": 576
         },
         "pagesChecked": 5,
         "perPage": [
           {
             "url": "https://arangia.gr/",
             "scores": {
-              "performance": 99,
+              "performance": 100,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 827,
-              "fcp": 381,
+              "lcp": 779,
+              "fcp": 323,
               "tbt": 0,
               "cls": 0.011,
-              "si": 651
+              "si": 576
             }
           },
           {
@@ -387,43 +397,43 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 684,
-              "fcp": 302,
+              "lcp": 640,
+              "fcp": 465,
               "tbt": 0,
-              "cls": 0.005,
-              "si": 418
+              "cls": 0.006,
+              "si": 615
             }
           },
           {
             "url": "https://arangia.gr/kos",
             "scores": {
-              "performance": 91,
+              "performance": 85,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 1892,
-              "fcp": 301,
+              "lcp": 2498,
+              "fcp": 431,
               "tbt": 0,
-              "cls": 0.011,
-              "si": 976
+              "cls": 0.015,
+              "si": 1522
             }
           },
           {
             "url": "https://arangia.gr/gallery",
             "scores": {
-              "performance": 97,
+              "performance": 92,
               "accessibility": 98,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 1211,
-              "fcp": 419,
+              "lcp": 1865,
+              "fcp": 434,
               "tbt": 0,
               "cls": 0.002,
-              "si": 796
+              "si": 914
             }
           },
           {
@@ -435,11 +445,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 758,
-              "fcp": 303,
+              "lcp": 768,
+              "fcp": 327,
               "tbt": 0,
               "cls": 0.001,
-              "si": 414
+              "si": 635
             }
           }
         ],
@@ -499,24 +509,11 @@
             ]
           },
           {
-            "id": "unused-javascript",
-            "title": "Reduce unused JavaScript",
-            "category": "performance",
-            "score": 0,
-            "displayValue": "Est savings of 23 KiB",
-            "pages": [
-              "https://arangia.gr/rooms",
-              "https://arangia.gr/kos",
-              "https://arangia.gr/gallery",
-              "https://arangia.gr/contact"
-            ]
-          },
-          {
             "id": "largest-contentful-paint-element",
             "title": "Largest Contentful Paint element",
             "category": "performance",
             "score": 0,
-            "displayValue": "1,890 ms",
+            "displayValue": "2,500 ms",
             "pages": [
               "https://arangia.gr/kos",
               "https://arangia.gr/gallery"
@@ -543,6 +540,16 @@
             ]
           },
           {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "",
+            "pages": [
+              "https://arangia.gr/contact"
+            ]
+          },
+          {
             "id": "label",
             "title": "Form elements do not have associated labels",
             "category": "accessibility",
@@ -560,6 +567,17 @@
             "displayValue": "",
             "pages": [
               "https://arangia.gr/contact"
+            ]
+          },
+          {
+            "id": "largest-contentful-paint",
+            "title": "Largest Contentful Paint",
+            "category": "performance",
+            "score": 47,
+            "displayValue": "2.5 s",
+            "pages": [
+              "https://arangia.gr/kos",
+              "https://arangia.gr/gallery"
             ]
           },
           {
@@ -584,6 +602,19 @@
             "displayValue": "",
             "pages": [
               "https://arangia.gr/",
+              "https://arangia.gr/rooms",
+              "https://arangia.gr/kos",
+              "https://arangia.gr/gallery",
+              "https://arangia.gr/contact"
+            ]
+          },
+          {
+            "id": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "category": "performance",
+            "score": 50,
+            "displayValue": "Est savings of 23 KiB",
+            "pages": [
               "https://arangia.gr/rooms",
               "https://arangia.gr/kos",
               "https://arangia.gr/gallery",
@@ -621,14 +652,23 @@
             ]
           },
           {
-            "id": "largest-contentful-paint",
-            "title": "Largest Contentful Paint",
+            "id": "speed-index",
+            "title": "Speed Index",
             "category": "performance",
-            "score": 67,
-            "displayValue": "1.9 s",
+            "score": 82,
+            "displayValue": "1.5 s",
             "pages": [
-              "https://arangia.gr/kos",
-              "https://arangia.gr/gallery"
+              "https://arangia.gr/kos"
+            ]
+          },
+          {
+            "id": "interactive",
+            "title": "Time to Interactive",
+            "category": "performance",
+            "score": 89,
+            "displayValue": "2.5 s",
+            "pages": [
+              "https://arangia.gr/kos"
             ]
           }
         ],
@@ -677,7 +717,7 @@
     },
     "arogikos-gr": {
       "url": "https://arogikos.gr/",
-      "scannedAt": "2026-12-14T20:20:50.347Z",
+      "scannedAt": "2026-12-21T11:30:21.326Z",
       "pages": [
         "https://arogikos.gr/",
         "https://arogikos.gr/sxetika-me-emas",
@@ -894,7 +934,7 @@
     },
     "delianco-com": {
       "url": "https://delianco.com/",
-      "scannedAt": "2026-12-14T20:23:08.150Z",
+      "scannedAt": "2026-12-21T11:32:45.508Z",
       "pages": [
         "https://delianco.com/"
       ],
@@ -979,7 +1019,7 @@
     },
     "feedgenix-com": {
       "url": "https://feedgenix.com/",
-      "scannedAt": "2026-12-14T20:23:26.215Z",
+      "scannedAt": "2026-12-21T11:33:05.087Z",
       "pages": [
         "https://feedgenix.com/"
       ],
@@ -991,11 +1031,11 @@
           "seo": 63
         },
         "metrics": {
-          "lcp": 1138,
-          "fcp": 1138,
+          "lcp": 1321,
+          "fcp": 1321,
           "tbt": 0,
           "cls": 0.061,
-          "si": 1252
+          "si": 1462
         },
         "pagesChecked": 1,
         "perPage": [
@@ -1008,11 +1048,11 @@
               "seo": 63
             },
             "metrics": {
-              "lcp": 1138,
-              "fcp": 1138,
+              "lcp": 1321,
+              "fcp": 1321,
               "tbt": 0,
               "cls": 0.061,
-              "si": 1252
+              "si": 1462
             }
           }
         ],
@@ -1032,7 +1072,17 @@
             "title": "Render blocking requests",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 120 ms",
+            "displayValue": "Est savings of 210 ms",
+            "pages": [
+              "https://feedgenix.com/"
+            ]
+          },
+          {
+            "id": "render-blocking-resources",
+            "title": "Eliminate render-blocking resources",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "Est savings of 60 ms",
             "pages": [
               "https://feedgenix.com/"
             ]
@@ -1063,16 +1113,6 @@
             "category": "seo",
             "score": 0,
             "displayValue": "",
-            "pages": [
-              "https://feedgenix.com/"
-            ]
-          },
-          {
-            "id": "render-blocking-resources",
-            "title": "Eliminate render-blocking resources",
-            "category": "performance",
-            "score": 50,
-            "displayValue": "Est savings of 0 ms",
             "pages": [
               "https://feedgenix.com/"
             ]
@@ -1129,11 +1169,11 @@
           "seo": 63
         },
         "metrics": {
-          "lcp": 479,
-          "fcp": 479,
+          "lcp": 507,
+          "fcp": 507,
           "tbt": 0,
           "cls": 0.029,
-          "si": 563
+          "si": 630
         },
         "pagesChecked": 1,
         "perPage": [
@@ -1146,11 +1186,11 @@
               "seo": 63
             },
             "metrics": {
-              "lcp": 479,
-              "fcp": 479,
+              "lcp": 507,
+              "fcp": 507,
               "tbt": 0,
               "cls": 0.029,
-              "si": 563
+              "si": 630
             }
           }
         ],
@@ -1243,7 +1283,7 @@
     },
     "kalimeraapp-gr": {
       "url": "https://kalimeraapp.gr/",
-      "scannedAt": "2026-12-14T20:23:54.217Z",
+      "scannedAt": "2026-12-21T11:33:35.960Z",
       "pages": [
         "https://kalimeraapp.gr/",
         "https://kalimeraapp.gr/privacy-policy"
@@ -1256,11 +1296,11 @@
           "seo": 100
         },
         "metrics": {
-          "lcp": 1327,
-          "fcp": 1060,
-          "tbt": 0,
+          "lcp": 1738,
+          "fcp": 1025,
+          "tbt": 12,
           "cls": 0.002,
-          "si": 1549
+          "si": 1525
         },
         "pagesChecked": 2,
         "perPage": [
@@ -1273,11 +1313,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 1327,
-              "fcp": 1060,
-              "tbt": 0,
+              "lcp": 1738,
+              "fcp": 1025,
+              "tbt": 12,
               "cls": 0.002,
-              "si": 1549
+              "si": 1525
             }
           },
           {
@@ -1289,15 +1329,26 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 1000,
-              "fcp": 1000,
+              "lcp": 978,
+              "fcp": 978,
               "tbt": 0,
               "cls": 0.004,
-              "si": 1000
+              "si": 1079
             }
           }
         ],
         "issues": [
+          {
+            "id": "legacy-javascript-insight",
+            "title": "Legacy JavaScript",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "Est savings of 8 KiB",
+            "pages": [
+              "https://kalimeraapp.gr/",
+              "https://kalimeraapp.gr/privacy-policy"
+            ]
+          },
           {
             "id": "network-dependency-tree-insight",
             "title": "Network dependency tree",
@@ -1310,33 +1361,22 @@
             ]
           },
           {
+            "id": "legacy-javascript",
+            "title": "Avoid serving legacy JavaScript to modern browsers",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "Est savings of 8 KiB",
+            "pages": [
+              "https://kalimeraapp.gr/",
+              "https://kalimeraapp.gr/privacy-policy"
+            ]
+          },
+          {
             "id": "cache-insight",
             "title": "Use efficient cache lifetimes",
             "category": "performance",
             "score": 50,
             "displayValue": "Est savings of 16 KiB",
-            "pages": [
-              "https://kalimeraapp.gr/",
-              "https://kalimeraapp.gr/privacy-policy"
-            ]
-          },
-          {
-            "id": "legacy-javascript-insight",
-            "title": "Legacy JavaScript",
-            "category": "performance",
-            "score": 50,
-            "displayValue": "Est savings of 8 KiB",
-            "pages": [
-              "https://kalimeraapp.gr/",
-              "https://kalimeraapp.gr/privacy-policy"
-            ]
-          },
-          {
-            "id": "legacy-javascript",
-            "title": "Avoid serving legacy JavaScript to modern browsers",
-            "category": "performance",
-            "score": 50,
-            "displayValue": "Est savings of 8 KiB",
             "pages": [
               "https://kalimeraapp.gr/",
               "https://kalimeraapp.gr/privacy-policy"
@@ -1388,11 +1428,11 @@
           "seo": 100
         },
         "metrics": {
-          "lcp": 408,
-          "fcp": 283,
+          "lcp": 423,
+          "fcp": 294,
           "tbt": 0,
           "cls": 0,
-          "si": 446
+          "si": 550
         },
         "pagesChecked": 2,
         "perPage": [
@@ -1405,11 +1445,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 408,
-              "fcp": 283,
+              "lcp": 423,
+              "fcp": 294,
               "tbt": 0,
               "cls": 0,
-              "si": 446
+              "si": 550
             }
           },
           {
@@ -1421,11 +1461,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 454,
-              "fcp": 331,
+              "lcp": 435,
+              "fcp": 318,
               "tbt": 0,
               "cls": 0.002,
-              "si": 375
+              "si": 493
             }
           }
         ],
@@ -1536,7 +1576,7 @@
     },
     "la-islakos-gr": {
       "url": "https://la-islakos.gr/",
-      "scannedAt": "2026-12-14T20:24:50.614Z",
+      "scannedAt": "2026-12-21T11:34:38.220Z",
       "pages": [
         "https://la-islakos.gr/"
       ],
@@ -1548,11 +1588,11 @@
           "seo": 100
         },
         "metrics": {
-          "lcp": 1506,
-          "fcp": 1353,
-          "tbt": 0,
+          "lcp": 1494,
+          "fcp": 1457,
+          "tbt": 36,
           "cls": 0.008,
-          "si": 1500
+          "si": 2306
         },
         "pagesChecked": 1,
         "perPage": [
@@ -1565,21 +1605,31 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 1506,
-              "fcp": 1353,
-              "tbt": 0,
+              "lcp": 1494,
+              "fcp": 1457,
+              "tbt": 36,
               "cls": 0.008,
-              "si": 1500
+              "si": 2306
             }
           }
         ],
         "issues": [
           {
+            "id": "document-latency-insight",
+            "title": "Document request latency",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "Est savings of 560 ms",
+            "pages": [
+              "https://la-islakos.gr/"
+            ]
+          },
+          {
             "id": "font-display-insight",
             "title": "Font display",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 80 ms",
+            "displayValue": "Est savings of 160 ms",
             "pages": [
               "https://la-islakos.gr/"
             ]
@@ -1590,6 +1640,16 @@
             "category": "performance",
             "score": 0,
             "displayValue": "",
+            "pages": [
+              "https://la-islakos.gr/"
+            ]
+          },
+          {
+            "id": "server-response-time",
+            "title": "Reduce initial server response time",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "Root document took 660 ms",
             "pages": [
               "https://la-islakos.gr/"
             ]
@@ -1649,7 +1709,7 @@
             "title": "Reduce unused JavaScript",
             "category": "performance",
             "score": 50,
-            "displayValue": "Est savings of 141 KiB",
+            "displayValue": "Est savings of 140 KiB",
             "pages": [
               "https://la-islakos.gr/"
             ]
@@ -1688,11 +1748,11 @@
           "seo": 100
         },
         "metrics": {
-          "lcp": 673,
-          "fcp": 384,
+          "lcp": 696,
+          "fcp": 474,
           "tbt": 0,
-          "cls": 0.01,
-          "si": 509
+          "cls": 0.018,
+          "si": 816
         },
         "pagesChecked": 1,
         "perPage": [
@@ -1705,11 +1765,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 673,
-              "fcp": 384,
+              "lcp": 696,
+              "fcp": 474,
               "tbt": 0,
-              "cls": 0.01,
-              "si": 509
+              "cls": 0.018,
+              "si": 816
             }
           }
         ],
@@ -1719,7 +1779,7 @@
             "title": "Font display",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 40 ms",
+            "displayValue": "Est savings of 180 ms",
             "pages": [
               "https://la-islakos.gr/"
             ]
@@ -1729,7 +1789,7 @@
             "title": "Improve image delivery",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 361 KiB",
+            "displayValue": "Est savings of 348 KiB",
             "pages": [
               "https://la-islakos.gr/"
             ]
@@ -1823,7 +1883,7 @@
     },
     "onehublabs-com": {
       "url": "https://onehublabs.com/",
-      "scannedAt": "2026-12-14T20:25:25.979Z",
+      "scannedAt": "2026-12-21T11:35:22.493Z",
       "pages": [
         "https://onehublabs.com/",
         "https://onehublabs.com/el/",
@@ -1833,66 +1893,66 @@
       ],
       "mobile": {
         "scores": {
-          "performance": 86,
+          "performance": 98,
           "accessibility": 100,
           "best-practices": 100,
           "seo": 100
         },
         "metrics": {
-          "lcp": 1747,
-          "fcp": 1205,
-          "tbt": 560,
+          "lcp": 1769,
+          "fcp": 1220,
+          "tbt": 0,
           "cls": 0,
-          "si": 1848
+          "si": 1853
         },
         "pagesChecked": 5,
         "perPage": [
           {
             "url": "https://onehublabs.com/",
             "scores": {
-              "performance": 86,
+              "performance": 100,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 1747,
-              "fcp": 1205,
-              "tbt": 560,
+              "lcp": 1769,
+              "fcp": 1220,
+              "tbt": 0,
               "cls": 0,
-              "si": 1848
+              "si": 1853
             }
           },
           {
             "url": "https://onehublabs.com/el/",
             "scores": {
-              "performance": 89,
+              "performance": 98,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 1964,
-              "fcp": 1371,
-              "tbt": 414,
+              "lcp": 2046,
+              "fcp": 1532,
+              "tbt": 5,
               "cls": 0,
-              "si": 1956
+              "si": 2010
             }
           },
           {
             "url": "https://onehublabs.com/de/",
             "scores": {
-              "performance": 86,
+              "performance": 99,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 1804,
-              "fcp": 1354,
-              "tbt": 509,
+              "lcp": 1893,
+              "fcp": 1368,
+              "tbt": 0,
               "cls": 0,
-              "si": 1881
+              "si": 1917
             }
           },
           {
@@ -1904,27 +1964,27 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 1667,
-              "fcp": 1208,
+              "lcp": 1653,
+              "fcp": 1353,
               "tbt": 0,
               "cls": 0.001,
-              "si": 1208
+              "si": 1353
             }
           },
           {
             "url": "https://onehublabs.com/el/services/",
             "scores": {
-              "performance": 100,
+              "performance": 99,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 1653,
-              "fcp": 1203,
+              "lcp": 1681,
+              "fcp": 1365,
               "tbt": 0,
               "cls": 0,
-              "si": 1203
+              "si": 1365
             }
           }
         ],
@@ -1940,6 +2000,17 @@
               "https://onehublabs.com/el/",
               "https://onehublabs.com/de/",
               "https://onehublabs.com/services/",
+              "https://onehublabs.com/el/services/"
+            ]
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "",
+            "pages": [
+              "https://onehublabs.com/",
               "https://onehublabs.com/el/services/"
             ]
           },
@@ -1962,7 +2033,7 @@
             "title": "Render blocking requests",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 150 ms",
+            "displayValue": "Est savings of 110 ms",
             "pages": [
               "https://onehublabs.com/",
               "https://onehublabs.com/el/",
@@ -1976,7 +2047,7 @@
             "title": "Reduce unused JavaScript",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 29 KiB",
+            "displayValue": "Est savings of 31 KiB",
             "pages": [
               "https://onehublabs.com/",
               "https://onehublabs.com/el/",
@@ -1986,36 +2057,12 @@
             ]
           },
           {
-            "id": "mainthread-work-breakdown",
-            "title": "Minimize main-thread work",
-            "category": "performance",
-            "score": 0,
-            "displayValue": "2.5 s",
-            "pages": [
-              "https://onehublabs.com/",
-              "https://onehublabs.com/el/",
-              "https://onehublabs.com/de/"
-            ]
-          },
-          {
             "id": "render-blocking-resources",
             "title": "Eliminate render-blocking resources",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 150 ms",
+            "displayValue": "Est savings of 110 ms",
             "pages": [
-              "https://onehublabs.com/el/",
-              "https://onehublabs.com/de/"
-            ]
-          },
-          {
-            "id": "max-potential-fid",
-            "title": "Max Potential First Input Delay",
-            "category": "performance",
-            "score": 3,
-            "displayValue": "650 ms",
-            "pages": [
-              "https://onehublabs.com/",
               "https://onehublabs.com/el/",
               "https://onehublabs.com/de/"
             ]
@@ -2077,11 +2124,11 @@
             ]
           },
           {
-            "id": "total-blocking-time",
-            "title": "Total Blocking Time",
+            "id": "mainthread-work-breakdown",
+            "title": "Minimize main-thread work",
             "category": "performance",
-            "score": 53,
-            "displayValue": "560 ms",
+            "score": 50,
+            "displayValue": "2.4 s",
             "pages": [
               "https://onehublabs.com/",
               "https://onehublabs.com/el/",
@@ -2108,17 +2155,17 @@
       },
       "desktop": {
         "scores": {
-          "performance": 99,
+          "performance": 100,
           "accessibility": 100,
           "best-practices": 100,
           "seo": 100
         },
         "metrics": {
-          "lcp": 407,
-          "fcp": 327,
-          "tbt": 71,
+          "lcp": 418,
+          "fcp": 331,
+          "tbt": 0,
           "cls": 0,
-          "si": 628
+          "si": 687
         },
         "pagesChecked": 5,
         "perPage": [
@@ -2131,43 +2178,43 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 407,
-              "fcp": 327,
-              "tbt": 71,
+              "lcp": 418,
+              "fcp": 331,
+              "tbt": 0,
               "cls": 0,
-              "si": 628
+              "si": 687
             }
           },
           {
             "url": "https://onehublabs.com/el/",
             "scores": {
-              "performance": 99,
+              "performance": 100,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 410,
-              "fcp": 325,
-              "tbt": 106,
+              "lcp": 425,
+              "fcp": 338,
+              "tbt": 0,
               "cls": 0,
-              "si": 637
+              "si": 698
             }
           },
           {
             "url": "https://onehublabs.com/de/",
             "scores": {
-              "performance": 99,
+              "performance": 100,
               "accessibility": 100,
               "best-practices": 100,
               "seo": 100
             },
             "metrics": {
-              "lcp": 402,
-              "fcp": 322,
-              "tbt": 99,
+              "lcp": 427,
+              "fcp": 341,
+              "tbt": 0,
               "cls": 0,
-              "si": 632
+              "si": 687
             }
           },
           {
@@ -2179,11 +2226,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 405,
-              "fcp": 323,
+              "lcp": 420,
+              "fcp": 336,
               "tbt": 0,
               "cls": 0,
-              "si": 323
+              "si": 373
             }
           },
           {
@@ -2195,11 +2242,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 404,
-              "fcp": 322,
+              "lcp": 424,
+              "fcp": 334,
               "tbt": 0,
               "cls": 0,
-              "si": 322
+              "si": 396
             }
           }
         ],
@@ -2216,6 +2263,17 @@
               "https://onehublabs.com/de/",
               "https://onehublabs.com/services/",
               "https://onehublabs.com/el/services/"
+            ]
+          },
+          {
+            "id": "forced-reflow-insight",
+            "title": "Forced reflow",
+            "category": "performance",
+            "score": 0,
+            "displayValue": "",
+            "pages": [
+              "https://onehublabs.com/",
+              "https://onehublabs.com/services/"
             ]
           },
           {
@@ -2237,7 +2295,7 @@
             "title": "Reduce unused JavaScript",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 29 KiB",
+            "displayValue": "Est savings of 31 KiB",
             "pages": [
               "https://onehublabs.com/",
               "https://onehublabs.com/el/",
@@ -2315,18 +2373,6 @@
               "https://onehublabs.com/services/",
               "https://onehublabs.com/el/services/"
             ]
-          },
-          {
-            "id": "max-potential-fid",
-            "title": "Max Potential First Input Delay",
-            "category": "performance",
-            "score": 82,
-            "displayValue": "160 ms",
-            "pages": [
-              "https://onehublabs.com/",
-              "https://onehublabs.com/el/",
-              "https://onehublabs.com/de/"
-            ]
           }
         ],
         "axe": {
@@ -2349,7 +2395,7 @@
     },
     "ourbnb-gr": {
       "url": "https://ourbnb.gr/",
-      "scannedAt": "2026-12-14T20:29:41.099Z",
+      "scannedAt": "2026-12-21T11:39:54.344Z",
       "pages": [
         "https://ourbnb.gr/",
         "https://ourbnb.gr/en/",
@@ -2601,7 +2647,7 @@
     },
     "sunnydayskos-gr": {
       "url": "https://sunnydayskos.gr/",
-      "scannedAt": "2026-12-14T20:32:54.610Z",
+      "scannedAt": "2026-12-21T11:43:14.504Z",
       "pages": [
         "https://sunnydayskos.gr/",
         "https://sunnydayskos.gr/contact",
@@ -2617,11 +2663,11 @@
           "seo": 92
         },
         "metrics": {
-          "lcp": 1474,
-          "fcp": 1066,
+          "lcp": 1618,
+          "fcp": 1047,
           "tbt": 0,
           "cls": 0,
-          "si": 2166
+          "si": 2174
         },
         "pagesChecked": 5,
         "perPage": [
@@ -2634,11 +2680,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 1474,
-              "fcp": 1066,
+              "lcp": 1618,
+              "fcp": 1047,
               "tbt": 0,
               "cls": 0,
-              "si": 2166
+              "si": 2174
             }
           },
           {
@@ -2650,11 +2696,11 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 1576,
-              "fcp": 979,
+              "lcp": 1614,
+              "fcp": 1022,
               "tbt": 0,
               "cls": 0,
-              "si": 1898
+              "si": 1964
             }
           },
           {
@@ -2666,11 +2712,11 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 1236,
-              "fcp": 965,
+              "lcp": 1228,
+              "fcp": 1127,
               "tbt": 0,
               "cls": 0.011,
-              "si": 1955
+              "si": 2194
             }
           },
           {
@@ -2682,11 +2728,11 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 1441,
-              "fcp": 999,
+              "lcp": 1230,
+              "fcp": 1130,
               "tbt": 0,
               "cls": 0,
-              "si": 1830
+              "si": 2450
             }
           },
           {
@@ -2698,11 +2744,11 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 1739,
-              "fcp": 991,
+              "lcp": 1466,
+              "fcp": 1027,
               "tbt": 0,
               "cls": 0,
-              "si": 2052
+              "si": 2035
             }
           }
         ],
@@ -2712,7 +2758,7 @@
             "title": "Use efficient cache lifetimes",
             "category": "performance",
             "score": 0,
-            "displayValue": "Est savings of 33 KiB",
+            "displayValue": "Est savings of 34 KiB",
             "pages": [
               "https://sunnydayskos.gr/",
               "https://sunnydayskos.gr/contact",
@@ -2788,6 +2834,32 @@
             ]
           },
           {
+            "id": "render-blocking-insight",
+            "title": "Render blocking requests",
+            "category": "performance",
+            "score": 50,
+            "displayValue": "",
+            "pages": [
+              "https://sunnydayskos.gr/",
+              "https://sunnydayskos.gr/contact",
+              "https://sunnydayskos.gr/about"
+            ]
+          },
+          {
+            "id": "uses-responsive-images",
+            "title": "Properly size images",
+            "category": "performance",
+            "score": 50,
+            "displayValue": "Est savings of 9 KiB",
+            "pages": [
+              "https://sunnydayskos.gr/",
+              "https://sunnydayskos.gr/contact",
+              "https://sunnydayskos.gr/kos-island",
+              "https://sunnydayskos.gr/rooms",
+              "https://sunnydayskos.gr/about"
+            ]
+          },
+          {
             "id": "legacy-javascript",
             "title": "Avoid serving legacy JavaScript to modern browsers",
             "category": "performance",
@@ -2806,35 +2878,9 @@
             "title": "Serve static assets with an efficient cache policy",
             "category": "performance",
             "score": 50,
-            "displayValue": "11 resources found",
+            "displayValue": "12 resources found",
             "pages": [
               "https://sunnydayskos.gr/",
-              "https://sunnydayskos.gr/contact",
-              "https://sunnydayskos.gr/kos-island",
-              "https://sunnydayskos.gr/rooms",
-              "https://sunnydayskos.gr/about"
-            ]
-          },
-          {
-            "id": "render-blocking-insight",
-            "title": "Render blocking requests",
-            "category": "performance",
-            "score": 50,
-            "displayValue": "",
-            "pages": [
-              "https://sunnydayskos.gr/contact",
-              "https://sunnydayskos.gr/kos-island",
-              "https://sunnydayskos.gr/rooms",
-              "https://sunnydayskos.gr/about"
-            ]
-          },
-          {
-            "id": "uses-responsive-images",
-            "title": "Properly size images",
-            "category": "performance",
-            "score": 50,
-            "displayValue": "Est savings of 47 KiB",
-            "pages": [
               "https://sunnydayskos.gr/contact",
               "https://sunnydayskos.gr/kos-island",
               "https://sunnydayskos.gr/rooms",
@@ -2869,17 +2915,17 @@
       },
       "desktop": {
         "scores": {
-          "performance": 99,
+          "performance": 100,
           "accessibility": 98,
           "best-practices": 100,
           "seo": 92
         },
         "metrics": {
-          "lcp": 582,
-          "fcp": 306,
+          "lcp": 524,
+          "fcp": 330,
           "tbt": 0,
           "cls": 0,
-          "si": 691
+          "si": 838
         },
         "pagesChecked": 5,
         "perPage": [
@@ -2892,11 +2938,11 @@
               "seo": 100
             },
             "metrics": {
-              "lcp": 582,
-              "fcp": 306,
+              "lcp": 524,
+              "fcp": 330,
               "tbt": 0,
               "cls": 0,
-              "si": 691
+              "si": 838
             }
           },
           {
@@ -2908,11 +2954,11 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 541,
-              "fcp": 302,
+              "lcp": 489,
+              "fcp": 331,
               "tbt": 0,
               "cls": 0,
-              "si": 718
+              "si": 842
             }
           },
           {
@@ -2924,27 +2970,27 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 423,
-              "fcp": 304,
+              "lcp": 496,
+              "fcp": 429,
               "tbt": 0,
               "cls": 0,
-              "si": 718
+              "si": 917
             }
           },
           {
             "url": "https://sunnydayskos.gr/rooms",
             "scores": {
-              "performance": 99,
+              "performance": 100,
               "accessibility": 98,
               "best-practices": 100,
               "seo": 92
             },
             "metrics": {
-              "lcp": 648,
-              "fcp": 330,
+              "lcp": 483,
+              "fcp": 373,
               "tbt": 0,
               "cls": 0,
-              "si": 980
+              "si": 823
             }
           },
           {
@@ -2956,11 +3002,11 @@
               "seo": 92
             },
             "metrics": {
-              "lcp": 409,
-              "fcp": 290,
+              "lcp": 517,
+              "fcp": 396,
               "tbt": 0,
               "cls": 0,
-              "si": 758
+              "si": 882
             }
           }
         ],
@@ -2971,20 +3017,6 @@
             "category": "performance",
             "score": 0,
             "displayValue": "Est savings of 51 KiB",
-            "pages": [
-              "https://sunnydayskos.gr/",
-              "https://sunnydayskos.gr/contact",
-              "https://sunnydayskos.gr/kos-island",
-              "https://sunnydayskos.gr/rooms",
-              "https://sunnydayskos.gr/about"
-            ]
-          },
-          {
-            "id": "image-delivery-insight",
-            "title": "Improve image delivery",
-            "category": "performance",
-            "score": 0,
-            "displayValue": "Est savings of 106 KiB",
             "pages": [
               "https://sunnydayskos.gr/",
               "https://sunnydayskos.gr/contact",
@@ -3022,20 +3054,6 @@
             ]
           },
           {
-            "id": "uses-responsive-images",
-            "title": "Properly size images",
-            "category": "performance",
-            "score": 0,
-            "displayValue": "Est savings of 60 KiB",
-            "pages": [
-              "https://sunnydayskos.gr/",
-              "https://sunnydayskos.gr/contact",
-              "https://sunnydayskos.gr/kos-island",
-              "https://sunnydayskos.gr/rooms",
-              "https://sunnydayskos.gr/about"
-            ]
-          },
-          {
             "id": "meta-description",
             "title": "Document does not have a meta description",
             "category": "seo",
@@ -3060,6 +3078,20 @@
             ]
           },
           {
+            "id": "image-delivery-insight",
+            "title": "Improve image delivery",
+            "category": "performance",
+            "score": 50,
+            "displayValue": "Est savings of 106 KiB",
+            "pages": [
+              "https://sunnydayskos.gr/",
+              "https://sunnydayskos.gr/contact",
+              "https://sunnydayskos.gr/kos-island",
+              "https://sunnydayskos.gr/rooms",
+              "https://sunnydayskos.gr/about"
+            ]
+          },
+          {
             "id": "render-blocking-insight",
             "title": "Render blocking requests",
             "category": "performance",
@@ -3068,7 +3100,21 @@
             "pages": [
               "https://sunnydayskos.gr/",
               "https://sunnydayskos.gr/contact",
+              "https://sunnydayskos.gr/rooms",
+              "https://sunnydayskos.gr/about"
+            ]
+          },
+          {
+            "id": "uses-responsive-images",
+            "title": "Properly size images",
+            "category": "performance",
+            "score": 50,
+            "displayValue": "Est savings of 60 KiB",
+            "pages": [
+              "https://sunnydayskos.gr/",
+              "https://sunnydayskos.gr/contact",
               "https://sunnydayskos.gr/kos-island",
+              "https://sunnydayskos.gr/rooms",
               "https://sunnydayskos.gr/about"
             ]
           },
